@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@keyframes dashMove {
+  to {
+    stroke-dashoffset: -1000;
+  }
+}
+
+.animate-route {
+  animation: dashMove 15s linear infinite;
+}
